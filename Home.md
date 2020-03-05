@@ -1,0 +1,49 @@
+# Reference Materials
+## Documents
+1. https://developer.ibm.com/patterns/compose-bots-using-an-agent-bot/
+2. https://developer.ibm.com/patterns/building-a-chatbot-with-kubernetes-watson-assistant-and-elastic-search/
+3. https://developer.ibm.com/videos/demo-of-ibm-developer-mobile-app/
+4. https://www.preventionweb.net/publications/view/53347
+5. http://www.euro.who.int/en/health-topics/environment-and-health/water-and-sanitation/data-and-statistics
+
+## Data sets
+1. UN Words in Action https://www.preventionweb.net/publications/view/53347
+2. User provided data on where to find help
+3. TBD
+
+## Opinion Pieces
+1. TBD
+2. TBD
+3. TBD
+
+--------
+
+# Technology Suggestions
+
+## Possible IBM Cloud services (from cloud.ibm.com/catalog)
+
+- Watson Assistant
+- Watson Discovery
+- IBM Kubernetes Service
+- IBM Cloud Functions
+- IBM Weather Company API
+- Watson Speech to Text
+
+## Possible IBM Code Patterns (or other materials from developer.ibm.com)
+
+- [Automate post-disaster checks using drone imagery](https://developer.ibm.com/technologies/iot/patterns/automate-post-disaster-checks-and-foster-offline-communication)
+- [Survey flooded neighborhoods to identify survivors on rooftops and detect rescue boats](https://developer.ibm.com/tutorials/use-drones-after-floods-to-help-survivors-watson-visual-recognition/)
+- [Configuring mesh networking for the IoT](https://developer.ibm.com/technologies/iot/tutorials/create-iot-mesh-network)
+- [Build a chatbot for your mobile app](https://developer.ibm.com/patterns/building-a-chatbot-with-kubernetes-watson-assistant-and-elastic-search/)
+- [Rapid development of a scalable mobile application](https://developer.ibm.com/videos/demo-of-ibm-developer-mobile-app/)
+
+## Possible open source technologies (from The Linux Foundation, GitHub, Apache, etc)
+
+- Kubernetes
+- React Native
+- Flutter
+- Unity
+- TensorFlow
+
+
+
