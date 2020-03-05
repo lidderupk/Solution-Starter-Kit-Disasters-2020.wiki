@@ -11,6 +11,14 @@
 2. User provided data on where to find help
 3. TBD
 
+## Upkar ...
+# General Datasets
+1. https://www.kaggle.com/dataenergy/natural-disaster-data
+2. https://www.kaggle.com/beatnick/analyze-disasters
+3. https://www.kaggle.com/farazrahman/earthquake
+4. https://www.kaggle.com/criticalhits/canadian-disaster-database
+
+
 ## Opinion Pieces
 1. TBD
 2. TBD
@@ -37,6 +45,10 @@
 - [Build a chatbot for your mobile app](https://developer.ibm.com/patterns/building-a-chatbot-with-kubernetes-watson-assistant-and-elastic-search/)
 - [Rapid development of a scalable mobile application](https://developer.ibm.com/videos/demo-of-ibm-developer-mobile-app/)
 
+### Additional (Upkar)
+- https://developer.ibm.com/technologies/systems/patterns/systems-create-a-secure-disaster-donations-website - uses blockchain
+- 
+
 ## Possible open source technologies (from The Linux Foundation, GitHub, Apache, etc)
 
 - Kubernetes
@@ -44,6 +56,5 @@
 - Flutter
 - Unity
 - TensorFlow
-
 
 
