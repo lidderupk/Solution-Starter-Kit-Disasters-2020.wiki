@@ -26,6 +26,7 @@ Upkar
 2. https://www.kaggle.com/beatnick/analyze-disasters
 3. https://www.kaggle.com/farazrahman/earthquake
 4. https://www.kaggle.com/criticalhits/canadian-disaster-database
+5. https://catalog.data.gov/dataset?q=disaster
 
 
 ## Opinion Pieces
