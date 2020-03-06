@@ -6,6 +6,13 @@
 4. https://www.preventionweb.net/publications/view/53347
 5. http://www.euro.who.int/en/health-topics/environment-and-health/water-and-sanitation/data-and-statistics
 
+Upkar 
+- https://developer.ibm.com/callforcode/blogs/health-care-challenges-during-and-after-a-natural-disaster
+  - `+` diverse set of disasters
+- https://developer.ibm.com/podcasts/ibm_developer_podcast/015-john-walicki-code-and-response-coronavirus/ - podcast on coronavirus and code and response
+  - `+` relevant
+  - `+` different format - podcast
+
 ## Data sets
 1. UN Words in Action https://www.preventionweb.net/publications/view/53347
 2. User provided data on where to find help
@@ -47,6 +54,9 @@
 
 ### Additional (Upkar)
 - https://developer.ibm.com/technologies/systems/patterns/systems-create-a-secure-disaster-donations-website - uses blockchain
+- https://developer.ibm.com/patterns/visualize-data-with-python/
+  - `+` python and jupyter notebooks
+  - `-` uses pixie dust - no longer maintained by IBM
 - 
 
 ## Possible open source technologies (from The Linux Foundation, GitHub, Apache, etc)
