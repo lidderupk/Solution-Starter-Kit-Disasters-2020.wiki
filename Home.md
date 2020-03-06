@@ -12,6 +12,8 @@ Upkar
 - https://developer.ibm.com/podcasts/ibm_developer_podcast/015-john-walicki-code-and-response-coronavirus/ - podcast on coronavirus and code and response
   - `+` relevant
   - `+` different format - podcast
+- https://developer.ibm.com/articles/introduction-to-geospatial-data-using-python/ - article
+  - `+` not too many resources on geospatial
 
 ## Data sets
 1. UN Words in Action https://www.preventionweb.net/publications/view/53347
