@@ -27,6 +27,8 @@ Upkar
 3. https://www.kaggle.com/farazrahman/earthquake
 4. https://www.kaggle.com/criticalhits/canadian-disaster-database
 5. https://catalog.data.gov/dataset?q=disaster
+6. https://github.com/cvjena/eu-flood-dataset
+7. 
 
 
 ## Opinion Pieces
