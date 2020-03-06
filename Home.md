@@ -44,6 +44,9 @@ Upkar
 - IBM Weather Company API
 - Watson Speech to Text
 
+Possible MAX models?
+- TBD
+
 ## Possible IBM Code Patterns (or other materials from developer.ibm.com)
 
 - [Automate post-disaster checks using drone imagery](https://developer.ibm.com/technologies/iot/patterns/automate-post-disaster-checks-and-foster-offline-communication)
